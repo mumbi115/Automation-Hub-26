@@ -13,6 +13,8 @@ Use scripting to automate repetitive finance and ERP tasks: data cleaning, recon
 ## Structure
 - `Day01.py`: first script
 - New scripts are added as I learn, one per practice day
+- `Day02.py` : VAT calculator with an approval limit (variables, input, if/else)
 
 ## Progress log
 - Day 01: set up Git and GitHub, wrote my first script
+- Day 02: built a VAT calculator that flags invoices over a limit
