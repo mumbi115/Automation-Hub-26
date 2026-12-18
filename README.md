@@ -17,6 +17,7 @@ Use scripting to automate repetitive finance and ERP tasks: data cleaning, recon
 - `Day04.py`:Functions — reusable VAT calculator (`calculate_vat`), large-invoice check (`is_large`), and list totaler (`total_of_list`)
 - `Day05.py`:Dictionaries. Script: map account codes to account names and look them up.
 - New scripts are added as I learn, one per practice day
+`Day06.py`: Read and write text files. Script: read amounts from a .txt file and write a summary file.
 
 ## Progress log
 - Day 01: set up Git and GitHub, wrote my first script
@@ -24,3 +25,4 @@ Use scripting to automate repetitive finance and ERP tasks: data cleaning, recon
 - Day 03: wrote a script to total invoice amounts  and find the largest invoice 
 - Day 04: Functions — built `calculate_vat`, `is_large`, and `total_of_list` in `Day04.py`, tested edge cases and `sum()` match,
 - Day 5: Dictionaries — mapped account codes to names, handled unknown codes with `.get()`, computed net and per-account totals (`totals`),
+- Day 6:Reading and writing files — built `Day06.py` to read 7 invoices from `amounts.txt` (Total: `57620.5`, Largest: `25000.0`, Average: `8231.5`), write `summary.txt`, and export amounts over `10000` (`15000.0`, `25000.0`) to `large_invoices.txt`,
