@@ -15,7 +15,7 @@ Use scripting to automate repetitive finance and ERP tasks: data cleaning, recon
 - `Day02.py` : VAT calculator with an approval limit (variables, input, if/else)
 - `Day03.py`:Invoice totals with lists and loops
 - `Day04.py`:Functions — reusable VAT calculator (`calculate_vat`), large-invoice check (`is_large`), and list totaler (`total_of_list`)
-- `Day04.py`:Dictionaries. Script: map account codes to account names and look them up.
+- `Day05.py`:Dictionaries. Script: map account codes to account names and look them up.
 - New scripts are added as I learn, one per practice day
 
 ## Progress log
