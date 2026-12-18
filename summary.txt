@@ -1,0 +1,5 @@
+Invoice summary
+Count: 7
+Total: 57620.5
+Largest: 25000.0
+Average: 8231.5
