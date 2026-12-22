@@ -11,3 +11,12 @@ date,description,amount,category
 2026-11-25,Client payment GHI,6750.00,Sales
 2026-11-28,Bank fee,-45.00,Fees
 2026-11-30,Salary,-9800.00,Payroll
+2026-10-05,Office rent,-3200.00,Rent
+2026-10-14,Client payment JKL,9500.00,Sales
+2026-10-20,Software subscription,-249.00,Software
+2026-10-29,Salary,-9800.00,Payroll
+2026-12-02,Office rent,-3200.00,Rent
+2026-12-09,Client payment MNO,11000.00,Sales
+2026-12-15,Insurance,-1200.00,Insurance
+2026-12-19,Salary,-9800.00,Payroll
+2026-12-19,Internet,20000.00,Payroll
