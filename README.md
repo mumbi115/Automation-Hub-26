@@ -18,6 +18,7 @@ Use scripting to automate repetitive finance and ERP tasks: data cleaning, recon
 - `Day05.py`:Dictionaries. Script: map account codes to account names and look them up.
 - `Day06.py`:Read and write text files. Script: read amounts from a .txt file and write a summary file.
 - `Day08.py`:Install pandas. Load a CSV bank export and print the first 10 rows.
+- `Day09.py`:Filter and sum with pandas: all payments above 1,000, totals by month.
 - New scripts are added as I learn, one per practice day
 
 
@@ -29,3 +30,4 @@ Use scripting to automate repetitive finance and ERP tasks: data cleaning, recon
 - Day 5: Dictionaries — mapped account codes to names, handled unknown codes with `.get()`, computed net and per-account totals (`totals`),
 - Day 6:Reading and writing files — built `Day06.py` to read 7 invoices from `amounts.txt` (Total: `57620.5`, Largest: `25000.0`, Average: `8231.5`), write `summary.txt`, and export amounts over `10000` (`15000.0`, `25000.0`) to `large_invoices.txt`,
 - Day 8: Pandas CSV basics — installed `pandas`, loaded a bank export CSV with `pd.read_csv()`, printed the first 10 rows with `df.head(10)`, and verified row count.
+- Day 09: filtered a bank export by amount and category, and calculated monthly totals with pandas
