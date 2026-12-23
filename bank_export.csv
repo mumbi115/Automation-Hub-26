@@ -1,8 +1,8 @@
 date,description,amount,category
 2026-11-02,Office rent,-3200.00,Rent
-2026-11-03,Client payment ABC,12500.00,Sales
+2026-11-03,Client payment ABC,5500.00,Sales
 2026-11-05,Software subscription,-249.00,Software
-2026-11-08,Client payment XYZ,8000.00,Sales
+2026-11-08,Client payment XYZ,5000.00,Sales
 2026-11-10,Office supplies,-450.75,Supplies
 2026-11-12,Insurance,-1200.00,Insurance
 2026-11-15,Client payment DEF,15000.00,Sales
