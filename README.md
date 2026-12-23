@@ -34,4 +34,4 @@ Use scripting to automate repetitive finance and ERP tasks: data cleaning, recon
 - Day 8: Pandas CSV basics — installed `pandas`, loaded a bank export CSV with `pd.read_csv()`, printed the first 10 rows with `df.head(10)`, and verified row count.
 - Day 09: filtered a bank export by amount and category, and calculated monthly totals with pandas
 - Day 10: Excel export basics — installed `openpyxl`, created `Day10.py`, and wrote a header row + invoice table to `invoices_report.xlsx`.
-- [x] Day 11: Multi-sheet Excel reports & troubleshooting — wrote `Day11.py` to export `bank_report.xlsx` with a `Bank` sheet (including a `=SUM(...)` total) and a `Monthly` sheet (total and transaction count per month), resolving file-lock `PermissionError`s, sheet-variable ordering, and syntax/indentation issues.
+-Day 11: Multi-sheet Excel reports & troubleshooting — wrote `Day11.py` to export `bank_report.xlsx` with a `Bank` sheet (including a `=SUM(...)` total) and a `Monthly` sheet (total and transaction count per month), resolving file-lock `PermissionError`s, sheet-variable ordering, and syntax/indentation issues.
