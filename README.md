@@ -23,6 +23,7 @@ Use scripting to automate repetitive finance and ERP tasks: data cleaning, recon
 - `Day11.py`: Multi-sheet Excel reporting with `openpyxl` — build a `Bank` sheet with a dynamic `SUM` total row and a `Monthly` summary sheet with totals and transaction counts (`.count()`), plus safe re-run handling
 - `Day11b.py`:Format that Excel file: bold headers, number formats, column widths.
 - `Day12.py` : reconcile a ledger and a bank export (outer merge, unmatched rows, amount differences)
+- `Day13.py` (Project 1): Multi-file export merger — discover and load multiple CSV/Excel exports with `pathlib` and `pandas`, normalize schemas/dates, deduplicate records, and write a clean consolidated `.xlsx` report with summary sheets
 - New scripts are added as I learn, one per practice day
 
 
@@ -39,5 +40,6 @@ Use scripting to automate repetitive finance and ERP tasks: data cleaning, recon
 -Day 11: Multi-sheet Excel reports & troubleshooting — wrote `Day11.py` to export `bank_report.xlsx` with a `Bank` sheet (including a `=SUM(...)` total) and a `Monthly` sheet (total and transaction count per month), resolving file-lock `PermissionError`s, sheet-variable ordering, and syntax/indentation issues.
 -Day 11b: formatted the report with styles, widths and highlights
 - Day 12: built a mini reconciliation that lists unmatched items and amount differencesgit add .
+-Day 13 (Project 1): Merged multiple financial exports into one Excel report — built `Day13.py` to ingest several source files with `pandas`/`pathlib`, standardize column names and date formats, remove duplicates, and export a consolidated workbook with totals and breakdown sheets.
 
 
