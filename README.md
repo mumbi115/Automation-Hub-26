@@ -40,6 +40,6 @@ Use scripting to automate repetitive finance and ERP tasks: data cleaning, recon
 -Day 11: Multi-sheet Excel reports & troubleshooting — wrote `Day11.py` to export `bank_report.xlsx` with a `Bank` sheet (including a `=SUM(...)` total) and a `Monthly` sheet (total and transaction count per month), resolving file-lock `PermissionError`s, sheet-variable ordering, and syntax/indentation issues.
 -Day 11b: formatted the report with styles, widths and highlights
 - Day 12: built a mini reconciliation that lists unmatched items and amount differencesgit add .
--Day 13 (Project 1): Merged multiple financial exports into one Excel report — built `Day13.py` to ingest several source files with `pandas`/`pathlib`, standardize column names and date formats, remove duplicates, and export a consolidated workbook with totals and breakdown sheets.
+-Day 13 (Project 1): Merged multiple financial exports into one Excel report — built `Day13.py` to ingest several source files with `pandas`/`pathlib`, standardize column names and date formats, remove duplicates, and export a consolidated workbook with totals and breakdown sheets.For Project 1 on Day 13, I brought together everything from Weeks 1–2 into a single pipeline: instead of manually opening separate CSV or Excel exports, Day13.py locates the source files with pathlib, standardizes headers and dates, drops duplicate rows, and outputs one reconciled Excel workbook with summary totals. It turns scattered raw exports into an auditable handoff file."
 
 
