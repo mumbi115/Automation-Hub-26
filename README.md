@@ -38,4 +38,6 @@ Use scripting to automate repetitive finance and ERP tasks: data cleaning, recon
 - Day 10: Excel export basics — installed `openpyxl`, created `Day10.py`, and wrote a header row + invoice table to `invoices_report.xlsx`.
 -Day 11: Multi-sheet Excel reports & troubleshooting — wrote `Day11.py` to export `bank_report.xlsx` with a `Bank` sheet (including a `=SUM(...)` total) and a `Monthly` sheet (total and transaction count per month), resolving file-lock `PermissionError`s, sheet-variable ordering, and syntax/indentation issues.
 -Day 11b: formatted the report with styles, widths and highlights
-- Day 12: built a mini reconciliation that lists unmatched items and amount differences
+- Day 12: built a mini reconciliation that lists unmatched items and amount differencesgit add .
+
+
