@@ -21,6 +21,7 @@ Use scripting to automate repetitive finance and ERP tasks: data cleaning, recon
 - `Day09.py`:Filter and sum with pandas: all payments above 1,000, totals by month.
 - `Day10.py`: Excel export with `openpyxl` — create a new `.xlsx` workbook with a header row and invoice table
 - `Day11.py`: Multi-sheet Excel reporting with `openpyxl` — build a `Bank` sheet with a dynamic `SUM` total row and a `Monthly` summary sheet with totals and transaction counts (`.count()`), plus safe re-run handling
+- `Day11b.py`:Format that Excel file: bold headers, number formats, column widths.
 - New scripts are added as I learn, one per practice day
 
 
@@ -35,3 +36,4 @@ Use scripting to automate repetitive finance and ERP tasks: data cleaning, recon
 - Day 09: filtered a bank export by amount and category, and calculated monthly totals with pandas
 - Day 10: Excel export basics — installed `openpyxl`, created `Day10.py`, and wrote a header row + invoice table to `invoices_report.xlsx`.
 -Day 11: Multi-sheet Excel reports & troubleshooting — wrote `Day11.py` to export `bank_report.xlsx` with a `Bank` sheet (including a `=SUM(...)` total) and a `Monthly` sheet (total and transaction count per month), resolving file-lock `PermissionError`s, sheet-variable ordering, and syntax/indentation issues.
+-Day 11b: formatted the report with styles, widths and highlights
